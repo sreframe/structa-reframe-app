@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Structa Reframe · Portal UdA</title>
+  <meta name="description" content="Prototip de portal postformatiu Structa Reframe adaptat a un cas demo de la Universitat d'Andorra." />
+  <meta name="theme-color" content="#006d77" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="assets/structa-symbol.png" />
+</head>
+<body>
+  <main>
+    <section id="login-screen" class="login-screen">
+      <div class="login-card">
+        <div class="brand-line brand-line-centered">
+          <img src="assets/structa-icon-clean.png" alt="Structa Reframe" />
+        </div>
+
+        <div class="login-title">
+          <p class="overline">Portal postformatiu</p>
+          <h1>Accés client</h1>
+          <p>Demo institucional: agència docent, coordinació interna i eines de suport no pedagògiques.</p>
+        </div>
+
+        <form id="login-form" class="login-form">
+          <label>
+            Usuari
+            <input id="username" type="text" placeholder="01" autocomplete="username" />
+          </label>
+          <label>
+            Contrasenya
+            <input id="password" type="password" placeholder="1234" autocomplete="current-password" />
+          </label>
+          <p id="login-error" class="login-error" aria-live="polite"></p>
+          <button type="submit">Entrar</button>
+        </form>
+
+        <div class="credentials">
+          <code>usuari 01</code>
+          <code>contrasenya 1234</code>
+        </div>
+      </div>
+    </section>
+
+    <section id="app-shell" class="app-shell hidden">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <img src="assets/structa-icon-clean.png" alt="Structa Reframe" />
+          <div>
+            <strong>Structa Reframe</strong>
+            <span>Client portal</span>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Navegació principal">
+          <button class="nav-item active" data-view="institucio">Institució</button>
+          <button class="nav-item" data-view="metodologia">Metodologia</button>
+          <button class="nav-item" data-view="ia">IA Structa</button>
+          <button class="nav-item" data-view="configuracio">Configuració</button>
+        </nav>
+
+        <div class="sidebar-note">
+          <span>Demo</span>
+          <p>Cas adaptat a la Universitat d’Andorra per mostrar transferència postformativa i suport IA.</p>
+        </div>
+
+        <button id="logout-btn" class="logout-btn">Tancar sessió</button>
+      </aside>
+
+      <section class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="overline">Universitat d’Andorra</p>
+            <h2 id="view-title">Institució</h2>
+          </div>
+          <div class="phase">
+            <span></span>
+            Programa pilot · Agència docent i coordinació interna
+          </div>
+        </header>
+
+        <section id="view-institucio" class="view active-view">
+          <div class="hero-card">
+            <div>
+              <p class="overline">Cas client demo</p>
+              <div class="client-heading">
+                <div>
+                  <h3>Universitat d’Andorra</h3>
+                  <p>
+                    Programa pilot per comprendre i aplicar eines no pedagògiques que milloren la coordinació interna
+                    del professorat i, de manera indirecta, l’experiència de l’alumnat.
+                  </p>
+                </div>
+                <img class="client-logo" src="assets/uda-logo.png" alt="Universitat d’Andorra" />
+              </div>
+            </div>
+            <div class="mini-stack">
+              <span>Diagnosi</span>
+              <span>Formació aplicada</span>
+              <span>Seguiment</span>
+            </div>
+          </div>
+
+          <div class="metrics">
+            <article>
+              <span>Fase</span>
+              <strong>Postformació</strong>
+              <p>Transferència conductual després de les sessions.</p>
+            </article>
+            <article>
+              <span>Focus</span>
+              <strong>Agència docent</strong>
+              <p>Clarificar criteris, responsabilitats i marge d’acció compartit.</p>
+            </article>
+            <article>
+              <span>Suport</span>
+              <strong>Eines de suport</strong>
+              <p>IA, criteris, microaccions i marcs de coordinació no pedagògica.</p>
+            </article>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <p class="overline">Lectura del cas</p>
+                <h3>Necessitat institucional treballada</h3>
+              </div>
+            </div>
+            <div class="case-grid">
+              <div>
+                <strong>Problema observat</strong>
+                <p>Les eines de coordinació, seguiment o suport digital poden ser percebudes com a càrrega si no se n’entén el sentit pràctic.</p>
+              </div>
+              <div>
+                <strong>Hipòtesi de treball</strong>
+                <p>Quan el professorat comprèn el marc, el marge d’ús i la utilitat concreta de l’eina, augmenta l’apropiació i baixa la fricció.</p>
+              </div>
+              <div>
+                <strong>Impacte esperat</strong>
+                <p>Millor coordinació docent, criteris més homogenis i una experiència més coherent per a l’alumnat.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel case-specific-panel">
+            <div class="panel-head">
+              <div>
+                <p class="overline">Fitxa específica UdA</p>
+                <h3>Delimitació del cas pilot</h3>
+              </div>
+            </div>
+            <div class="specific-grid">
+              <div><span>Àmbit</span><strong>Coordinació interna del professorat</strong></div>
+              <div><span>Tipus d’eines</span><strong>No pedagògiques: comunicació, IA, criteris i seguiment</strong></div>
+              <div><span>Col·lectiu</span><strong>Professorat, coordinació acadèmica i equips de suport</strong></div>
+              <div><span>Finalitat</span><strong>Millorar dinàmiques internes que impacten indirectament l’alumnat</strong></div>
+              <div><span>Rol Structa</span><strong>No substitueix la pedagogia: ordena l’arquitectura humana del treball</strong></div>
+              <div><span>Evidència esperada</span><strong>Microaccions aplicades, millor comprensió i menys fricció comunicativa</strong></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="view-metodologia" class="view">
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <p class="overline">Arxiu metodològic</p>
+                <h3>Marcs de treball adaptats a agència docent i coordinació interna</h3>
+              </div>
+              <span class="soft-pill">6 eines actives</span>
+            </div>
+
+            <div class="tool-list">
+              <a class="tool-card" href="documents/01-framing-canvi.pdf" target="_blank">
+                <span>01</span>
+                <div>
+                  <strong>Framing del canvi</strong>
+                  <p>Per presentar eines internes com a suport a la coordinació docent, no com a control ni càrrega afegida.</p>
+                </div>
+              </a>
+              <a class="tool-card" href="documents/02-elm-comunicacio-interna.pdf" target="_blank">
+                <span>02</span>
+                <div>
+                  <strong>ELM i comunicació interna</strong>
+                  <p>Per comunicar noves eines al professorat tenint en compte saturació, temps disponible i confiança institucional.</p>
+                </div>
+              </a>
+              <a class="tool-card" href="documents/03-locus-control-cultura-preventiva.pdf" target="_blank">
+                <span>03</span>
+                <div>
+                  <strong>Locus de control</strong>
+                  <p>Per reconstruir marge d’acció: què depèn del docent, què depèn de l’equip i què depèn del sistema.</p>
+                </div>
+              </a>
+              <a class="tool-card" href="documents/04-rol-identitat-amenaca.pdf" target="_blank">
+                <span>04</span>
+                <div>
+                  <strong>Rol, identitat i reconeixement</strong>
+                  <p>Per evitar que eines o nous criteris siguin viscuts com una amenaça a l’autonomia o identitat docent.</p>
+                </div>
+              </a>
+              <a class="tool-card" href="documents/05-representacions-socials-lideratge.pdf" target="_blank">
+                <span>05</span>
+                <div>
+                  <strong>Representacions socials</strong>
+                  <p>Per entendre què representa “usar IA”, “coordinar-se” o “innovar” dins la cultura acadèmica compartida.</p>
+                </div>
+              </a>
+              <a class="tool-card" href="documents/06-agencia-grupal-transferencia.pdf" target="_blank">
+                <span>06</span>
+                <div>
+                  <strong>Agència grupal i transferència</strong>
+                  <p>Per passar de la comprensió de l’eina a micropràctiques compartides i revisades.</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section id="view-ia" class="view">
+          <div class="ia-layout">
+            <article class="avatar-card">
+              <div class="avatar-orb">
+                <img src="assets/structa-icon-clean.png" alt="Avatar IA Structa" />
+              </div>
+              <p class="overline">Assistent IA</p>
+              <h3>Avatar metodològic UdA</h3>
+              <p>
+                Simulació d’un chatbot postformatiu que ajuda el professorat a comprendre i aplicar eines no pedagògiques:
+                IA, comunicació, criteris de coordinació, rol i microaccions de seguiment.
+              </p>
+              <div class="chips">
+                <button data-prompt="Com puc explicar un canvi sense que es visqui com una imposició?">Canvi</button>
+                <button data-prompt="Com puc fer servir la IA sense perdre reflexió pròpia?">IA i aprenentatge</button>
+                <button data-prompt="Com puc donar feedback a un equip saturat?">Feedback</button>
+              </div>
+            </article>
+
+            <article class="chat-card">
+              <div id="chat-window" class="chat-window">
+                <div class="message bot">
+                  <div class="bubble">
+                    Hola. Soc l’assistent metodològic de Structa Reframe per al cas Universitat d’Andorra.
+                    Puc ajudar-te a comprendre i aplicar eines no pedagògiques que milloren la coordinació docent.
+                  </div>
+                </div>
+                <div class="message bot">
+                  <div class="bubble">
+                    Pots preguntar-me sobre comunicació interna, ús reflexiu de la IA, rol docent, coordinació entre professorat o transferència postformativa.
+                  </div>
+                </div>
+              </div>
+
+              <form id="chat-form" class="chat-form">
+                <input id="chat-input" type="text" placeholder="Escriu una pregunta..." />
+                <button type="submit">Enviar</button>
+              </form>
+            </article>
+          </div>
+        </section>
+
+        <section id="view-configuracio" class="view">
+          <div class="settings-grid">
+            <article class="panel">
+              <p class="overline">Perfil institucional</p>
+              <h3>Configuració del programa</h3>
+              <div class="form-grid">
+                <label>Institució<input type="text" value="Universitat d’Andorra" /></label>
+                <label>Programa<input type="text" value="Agència docent i coordinació interna" /></label>
+                <label>Participants<input type="text" value="Professorat, coordinació acadèmica i equips de suport" /></label>
+                <label>Fase<input type="text" value="Postformació" /></label>
+              </div>
+            </article>
+
+            <article class="panel">
+              <p class="overline">Seguiment</p>
+              <h3>Preferències demo</h3>
+              <div class="toggle-row"><span>Microacció setmanal</span><button class="toggle on"></button></div>
+              <div class="toggle-row"><span>Resum de transferència</span><button class="toggle on"></button></div>
+              <div class="toggle-row"><span>Mode confidencial</span><button class="toggle"></button></div>
+            </article>
+          </div>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
